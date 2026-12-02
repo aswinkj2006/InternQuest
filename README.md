@@ -1,91 +1,101 @@
-# InternQuest 🚀
-### Tactile 3D Sophomore & Undergraduate Internship Hub
+<p align="center">
+  <img src="assets/readme/hero.svg" alt="InternQuest — Tactile 3D Undergraduate Internship Hub" width="100%" />
+</p>
 
-**InternQuest** is a lightweight, responsive, and privacy-first single-page application designed for 2nd-year (sophomore) and undergraduate college students in India looking for tailored technical internships. 
+<p align="center">
+  <strong>Tactile 3D internship discovery hub &amp; Kanban tracker for undergraduate students, backed by a daily Python scraper.</strong>
+</p>
 
-It features a playful, tactile **3D claymorphic UI** (complete with micro-animations, custom cards, and drag-and-drop boards) combined with an automated daily web scraper that collects real-time opportunities from the web.
-
----
-
-## ✨ Features
-
-*   **🎨 Tactile 3D UI:** Custom claymorphic buttons, inputs, and cards built purely with CSS. Interacting with elements gives a tangible "pressed" feedback.
-*   **🇮🇳 Regional & Remote Focus:** Specifically tailored for Indian internship seekers, featuring Rupee (`₹`) stipend details and support for major tech hubs (Bangalore, Mumbai/Thane, Pune, Delhi/NCR, Kolkata, Hyderabad) as well as **Work from Home (WFH)** roles.
-*   **🎓 Sophomore-Friendly Vetting:** Built-in heuristics scan degree requisites, anti-senior terms, and title keywords to bubble up programs optimized for 2nd-year students (e.g., Google STEP, Microsoft Explore, standard undergrad co-ops).
-*   **🔒 Privacy First (Zero DB Backend):** All tracked applications and notes are synced directly to your browser's `localStorage`. No data ever leaves your device.
-*   **📋 Kanban Tracker Board:** Drag and drop your tracked internships across columns: **Applied**, **Interviewing**, **Offers**, and **Rejected**.
-*   **🎉 Interactive Celebrations:** Drop a card into the **Offers** column or select "Offer" in details to launch an custom HTML5 canvas confetti explosion!
-*   **⚡ Auto-Tracking Redirection:** Clicking **Apply Now** opens the application portal in a new tab and triggers a prompt to automatically add the role to your tracker board.
-*   **🔄 Daily Automated Scrape:** A GitHub Action runs a Python scraper every day to pull fresh postings and push them to the public catalog.
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" /></a>
+  <img src="https://img.shields.io/badge/JavaScript-ES6-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white" alt="Python 3" />
+  <img src="https://img.shields.io/github/last-commit/aswinkj2006/InternQuest" alt="Last Commit" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack
+## Overview
 
-*   **Frontend:** HTML5, Vanilla JavaScript, Vanilla CSS3 (3D styles, CSS variables, drag-and-drop API).
-*   **Scraper:** Python 3, `BeautifulSoup4`, `Requests`.
-*   **Automation:** GitHub Actions (Scheduled Daily Cron Workflow).
-*   **Hosting:** GitHub Pages (Serverless & client-side).
+**InternQuest** is a zero-backend single-page application designed for 2nd-year (sophomore) and undergraduate students in India searching for technical internships. It pairs a tactile 3D neo-brutalist CSS interface with a scheduled GitHub Actions Python scraper (`scraper.py`) that refreshes `listings.json` daily and stores your personal application pipeline locally in `localStorage`.
 
----
+## Screenshots / Preview
 
-## ⚙️ How It Works
+<!-- TODO: add screenshots of the Discover Hub and Kanban Tracker Board -->
 
 ```mermaid
 graph TD
-    A[GitHub Actions Cron Job] -->|Runs Daily| B(scraper.py)
+    A[GitHub Actions Daily Cron] -->|Runs| B[scraper.py]
     B -->|Scrapes Internshala| C[listings.json]
-    C -->|Pushed to Repo| D(GitHub Pages App)
-    D -->|Fetches listings.json| E[Discover Hub UI]
-    E -->|Applied / Tracked| F(localStorage)
-    F -->|Filters out tracked roles| E
+    C -->|Committed to Repo| D[Static Web App]
+    D -->|Loads Listings| E[Discover Hub UI]
+    E -->|Apply / Track| F[Browser localStorage]
+    F -->|Hides Tracked Roles| E
 ```
 
-### 1. The Scraper (`scraper.py`)
-Queries regional computer science, python, web development, and WFH channels. It filters listings for unique entries, extracts company details, stipends, durations, and skills, then outputs them into `listings.json`.
+## Features
 
-### 2. The Filter Pipeline
-The client-side JS automatically compares the listings in `listings.json` with the user's `localStorage` tracking board. **Any internship that has been tracked/applied is automatically hidden from the Discover Hub** to keep the search feed fresh.
+- **Tactile 3D CSS UI**: Custom 3D-shadowed cards, buttons, and panels built in pure CSS (`style.css`) with zero UI framework overhead.
+- **India & Remote Internship Focus**: Categorizes roles into Software, AI/ML/Data, Product, and Hardware, with Rupee (`₹`) stipends, duration, and WFH/city filters.
+- **Sophomore-Friendly Filter**: Built-in toggle (`isSophomoreFilterActive`) to surface undergraduate and 2nd-year-friendly opportunities.
+- **Kanban Application Tracker**: Drag-and-drop board across **Applied**, **Interviewing**, **Offers**, and **Rejected**, persisted in `localStorage`.
+- **Auto-Tracking & Confetti**: Clicking **Apply Now** prompts to track the role automatically; moving an application to **Offers** triggers an HTML5 canvas confetti celebration.
+- **Automated Daily Catalog**: `.github/workflows/scrape.yml` runs `scraper.py` via BeautifulSoup4 + Requests to update `listings.json` (with an offline fallback seed list in `app.js`).
 
----
+## Tech Stack
 
-## 🚀 Local Development
+| Layer | Technology |
+|---|---|
+| Frontend | HTML5, Vanilla JavaScript (`app.js`), Vanilla CSS3 (`style.css`) |
+| Scraper | Python 3, `requests`, `beautifulsoup4` (`scraper.py`) |
+| Automation | GitHub Actions (`.github/workflows/scrape.yml`) |
+| Persistence | Browser `localStorage` + static `listings.json` |
 
-### 1. Run the App
-To view the web app locally, run a lightweight HTTP server in the project directory:
+## Getting Started
+
+### Prerequisites
+
+- Python 3.9+ (for local server and optional manual scraping)
+- `requests` and `beautifulsoup4` (only needed to run `scraper.py` locally)
+
+### Run the Web App Locally
+
 ```bash
-python -m http.server 8000
+git clone https://github.com/aswinkj2006/InternQuest.git
+cd InternQuest
+python3 -m http.server 8000
 ```
-Then, open your browser and go to `http://localhost:8000`.
 
-### 2. Run the Scraper Locally
-To fetch the latest jobs manually and update `listings.json`:
+Open `http://localhost:8000` in your browser.
+
+### Run the Scraper Manually (Optional)
+
 ```bash
-# Install dependencies
 pip install requests beautifulsoup4
-
-# Run scraper
-python scraper.py
+python3 scraper.py
 ```
 
----
+## Project Structure
 
-## 🌐 Deploy to GitHub Pages
+```text
+├── .github/workflows/
+│   └── scrape.yml       # Scheduled daily GitHub Actions scraper job
+├── assets/readme/       # README visual assets
+├── app.js               # State management, filtering, Kanban drag-and-drop
+├── index.html           # Single-page app entry point
+├── listings.json        # Auto-updated internship catalog
+├── scraper.py           # Internshala scraper outputting listings.json
+└── style.css            # Tactile 3D UI styles and status tokens
+```
 
-1. **Initialize Git & Push:**
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit"
-   git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-   git push -u origin main
-   ```
-2. **Enable Pages:** Go to your repo's **Settings** -> **Pages** -> Select the `main` branch, `/ (root)` folder -> click **Save**.
-3. **Enable Actions Write Access:** Go to **Settings** -> **Actions** -> **General** -> scroll to **Workflow permissions** -> Select **Read and write permissions** -> click **Save** (so the scraper can update listings).
+## Contributing
 
----
+Issues and pull requests are welcome. If deploying your own fork to GitHub Pages, enable **Read and write permissions** under **Settings → Actions → General → Workflow permissions** so the daily scraper can commit `listings.json`.
 
-## 📝 License
+## License
 
-This project is open-source and available under the [MIT License](LICENSE). Feel free to clone, customize, and deploy your own tracker!
+This project is licensed under the [MIT License](LICENSE).
+
+## Author
+
+**Aswin K J** — [@aswinkj2006](https://github.com/aswinkj2006)
