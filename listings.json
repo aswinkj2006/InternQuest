@@ -1,58 +1,28 @@
 [
     {
-        "id": "3357872",
-        "company_name": "Assetcues Solutions Private Limited",
-        "title": "Angular Developer",
+        "id": "3359914",
+        "company_name": "ViralChilly",
+        "title": "WordPress Developer",
         "category": "Software",
         "locations": [
-            "Pune"
+            "Jaipur"
         ],
-        "url": "https://internshala.com/internship/detail/angular-developer-internship-in-pune-at-assetcues-solutions-private-limited1797930419",
+        "url": "https://internshala.com/internship/detail/wordpress-developer-internship-in-jaipur-at-viralchilly1798203055",
         "degrees": [
             "Bachelor's"
         ],
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 10,000 - 20,000 /month",
-        "duration": "6 Months",
+        "date_posted": 1798573087,
+        "stipend": "₹ 3,000 - 6,000 /month",
+        "duration": "4 Months",
         "skills": [
+            "HTML",
+            "CSS",
             "JavaScript",
-            "HTML 5",
-            "CSS3",
-            "Bootstrap",
-            "REST API",
-            "Sass",
-            "TypeScript"
-        ]
-    },
-    {
-        "id": "3359009",
-        "company_name": "Assetcues Solutions Private Limited",
-        "title": "Flutter",
-        "category": "Product",
-        "locations": [
-            "Pune"
-        ],
-        "url": "https://internshala.com/internship/detail/flutter-internship-in-pune-at-assetcues-solutions-private-limited1798083945",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 10,000 - 20,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "Git",
-            "Mobile Application Development",
-            "UI & UX Design",
-            "SQLite",
-            "GitHub",
-            "Flutter",
-            "REST API"
+            "WordPress",
+            "English Proficiency (Spoken)"
         ]
     },
     {
@@ -70,7 +40,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 5,000 - 7,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -93,7 +63,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 10,000 - 15,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -102,84 +72,6 @@
             "English Proficiency (Spoken)",
             "Product Lifecycle Management(PLM)",
             "Product Strategy"
-        ]
-    },
-    {
-        "id": "3359914",
-        "company_name": "ViralChilly",
-        "title": "WordPress Developer",
-        "category": "Software",
-        "locations": [
-            "Jaipur"
-        ],
-        "url": "https://internshala.com/internship/detail/wordpress-developer-internship-in-jaipur-at-viralchilly1798203055",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 3,000 - 6,000 /month",
-        "duration": "4 Months",
-        "skills": [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "WordPress",
-            "English Proficiency (Spoken)"
-        ]
-    },
-    {
-        "id": "3360067",
-        "company_name": "Gateway Software Solutions",
-        "title": "SOC Analyst",
-        "category": "Software",
-        "locations": [
-            "Chennai, Coimbatore, Erode, Karur, Madurai, Pondicherry, Pollachi, Namakkal, Theni, Chengalpattu, Tiruppur, Avadi, Palakkad, Salem, Thiruvallur"
-        ],
-        "url": "https://internshala.com/internship/detail/soc-analyst-internship-in-multiple-locations-at-gateway-software-solutions1798264276",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 11,000 - 14,500 /month",
-        "duration": "6 Months",
-        "skills": [
-            "Network Security",
-            "Cybersecurity",
-            "Nmap",
-            "Splunk",
-            "Security tools",
-            "OWASP Top 10"
-        ]
-    },
-    {
-        "id": "3354045",
-        "company_name": "Jungleworks",
-        "title": "Software Testing",
-        "category": "Software",
-        "locations": [
-            "Chandigarh, Kharar, Mohali, Landran"
-        ],
-        "url": "https://internshala.com/internship/detail/software-testing-internship-in-multiple-locations-at-jungleworks1797325246",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 5,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "Software Testing",
-            "Manual Testing",
-            "Database Testing",
-            "Usability Testing"
         ]
     },
     {
@@ -197,11 +89,38 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 7,000 /month",
         "duration": "6 Months",
         "skills": [
             "Marathi Proficiency(Spoken)"
+        ]
+    },
+    {
+        "id": "3360067",
+        "company_name": "Gateway Software Solutions",
+        "title": "SOC Analyst",
+        "category": "Software",
+        "locations": [
+            "Chennai, Coimbatore, Erode, Karur, Madurai, Pondicherry, Pollachi, Namakkal, Theni, Chengalpattu, Tiruppur, Avadi, Palakkad, Salem, Thiruvallur"
+        ],
+        "url": "https://internshala.com/internship/detail/soc-analyst-internship-in-multiple-locations-at-gateway-software-solutions1798264276",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 11,000 - 14,500 /month",
+        "duration": "6 Months",
+        "skills": [
+            "Network Security",
+            "Cybersecurity",
+            "Nmap",
+            "Splunk",
+            "Security tools",
+            "OWASP Top 10"
         ]
     },
     {
@@ -219,7 +138,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 4,000 - 8,000 /month",
         "duration": "4 Months",
         "skills": [
@@ -233,100 +152,110 @@
         ]
     },
     {
-        "id": "3360676",
-        "company_name": "Women First India Foundation",
-        "title": "Cyber Security",
+        "id": "3361558",
+        "company_name": "Internshala",
+        "title": "Software Development Engineering (App)",
         "category": "Software",
         "locations": [
-            "Work from home"
+            "Gurgaon"
         ],
-        "url": "https://internshala.com/internship/detail/work-from-home-cyber-security-internship-at-women-first-india-foundation1798439389",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "Unpaid",
-        "duration": "1 Month",
-        "skills": [
-            "Python",
-            "Computer Networking",
-            "Linux",
-            "Ethical Hacking",
-            "VAPT",
-            "Web Application Security",
-            "Cybersecurity"
-        ]
-    },
-    {
-        "id": "3360938",
-        "company_name": "Zuget LLP",
-        "title": "Python Development",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Hyderabad"
-        ],
-        "url": "https://internshala.com/internship/detail/python-development-internship-in-hyderabad-at-zuget-llp1798459588",
+        "url": "https://internshala.com/internship/detail/software-development-engineering-app-internship-in-gurgaon-at-internshala1798548722",
         "degrees": [
             "Bachelor's"
         ],
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 18,000 - 20,000 /month",
+        "date_posted": 1798573087,
+        "stipend": "₹ 15,000 /month",
         "duration": "6 Months",
         "skills": [
-            "MySQL",
-            "Python"
+            "Java",
+            "XML",
+            "Git",
+            "Flutter",
+            "REST API",
+            "Dart",
+            "iOS"
         ]
     },
     {
-        "id": "3360882",
-        "company_name": "Zuget LLP",
-        "title": "Automation Testing",
+        "id": "3361559",
+        "company_name": "Ophtechnics Eyeline Systems Private Limited",
+        "title": "Business Intelligence",
         "category": "Software",
         "locations": [
-            "Hyderabad"
+            "Gurgaon, Manesar"
         ],
-        "url": "https://internshala.com/internship/detail/automation-testing-internship-in-hyderabad-at-zuget-llp1798454695",
+        "url": "https://internshala.com/internship/detail/business-intelligence-internship-in-multiple-locations-at-ophtechnics-eyeline-systems-private-limited1798548681",
         "degrees": [
             "Bachelor's"
         ],
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 18,000 - 20,000 /month",
+        "date_posted": 1798573087,
+        "stipend": "₹ 15,000 /month",
         "duration": "6 Months",
         "skills": [
             "Python",
-            "Selenium",
-            "Appium"
+            "SQL",
+            "Node.js",
+            "React",
+            "REST API"
         ]
     },
     {
-        "id": "3360694",
-        "company_name": "She Can Foundation",
-        "title": "Full Stack Development",
+        "id": "3361451",
+        "company_name": "ODN Digital Services Private Limited",
+        "title": "Catalog & Imagery(QC)",
+        "category": "Software",
+        "locations": [
+            "Delhi"
+        ],
+        "url": "https://internshala.com/internship/detail/catalog-imageryqc-internship-in-delhi-at-odn-digital-services-private-limited1798537630",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 5,000 - 10,000 /month",
+        "duration": "3 Months",
+        "skills": [
+            "MS-Office",
+            "MS-Word",
+            "MS-PowerPoint",
+            "Time Management",
+            "Operations",
+            "MS-Excel",
+            "Report Writing"
+        ]
+    },
+    {
+        "id": "3361420",
+        "company_name": "SelfCode Academy",
+        "title": "Course Developer (Ultimate Front - End Web Development)",
         "category": "Software",
         "locations": [
             "Work from home"
         ],
-        "url": "https://internshala.com/internship/detail/work-from-home-part-time-full-stack-development-internship-at-she-can-foundation1798440152",
+        "url": "https://internshala.com/internship/detail/work-from-home-part-time-course-developer-ultimate-front-end-web-development-internship-at-selfcode-academy1798537822",
         "degrees": [
             "Bachelor's"
         ],
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
-        "stipend": "Unpaid",
-        "duration": "1 Month",
+        "date_posted": 1798573087,
+        "stipend": "₹ 10,000 - 20,000 lump sum",
+        "duration": "3 Months",
         "skills": [
-            "HTML"
+            "Teaching",
+            "Web development",
+            "English Proficiency (Spoken)",
+            "Effective Communication"
         ]
     },
     {
@@ -344,34 +273,12 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "Unpaid",
         "duration": "1 Month",
         "skills": [
             "Java",
             "HTML"
-        ]
-    },
-    {
-        "id": "3360802",
-        "company_name": "InAmigos Foundation",
-        "title": "AI Web Development",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-ai-web-development-internship-at-inamigos-foundation1798449376",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "Unpaid",
-        "duration": "2 Weeks",
-        "skills": [
-            "English Proficiency (Spoken)"
         ]
     },
     {
@@ -389,13 +296,106 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 18,000 - 20,000 /month",
         "duration": "6 Months",
         "skills": [
             "Flutter",
             "Dart",
             "GetX"
+        ]
+    },
+    {
+        "id": "3360882",
+        "company_name": "Zuget LLP",
+        "title": "Automation Testing",
+        "category": "Software",
+        "locations": [
+            "Hyderabad"
+        ],
+        "url": "https://internshala.com/internship/detail/automation-testing-internship-in-hyderabad-at-zuget-llp1798454695",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 18,000 - 20,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "Python",
+            "Selenium",
+            "Appium"
+        ]
+    },
+    {
+        "id": "3360802",
+        "company_name": "InAmigos Foundation",
+        "title": "AI Web Development",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-ai-web-development-internship-at-inamigos-foundation1798449376",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "Unpaid",
+        "duration": "2 Weeks",
+        "skills": [
+            "English Proficiency (Spoken)"
+        ]
+    },
+    {
+        "id": "3361441",
+        "company_name": "She Can Foundation",
+        "title": "Front End Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-she-can-foundation1798536778",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "Unpaid",
+        "duration": "1 Month",
+        "skills": [
+            "HTML",
+            "Frontend development",
+            "Effective Communication"
+        ]
+    },
+    {
+        "id": "3361390",
+        "company_name": "NayePankh Foundation",
+        "title": "Java Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-java-development-internship-at-nayepankh-foundation1798530366",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "Unpaid",
+        "duration": "1 Month",
+        "skills": [
+            "Java",
+            "HTML"
         ]
     },
     {
@@ -413,7 +413,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 50,000 /month",
         "duration": "4 Months",
         "skills": [
@@ -425,31 +425,84 @@
         ]
     },
     {
-        "id": "3357531",
-        "company_name": "Alphanumeric Ideas Private Limited",
-        "title": "Full Stack Development",
+        "id": "3359009",
+        "company_name": "Assetcues Solutions Private Limited",
+        "title": "Flutter",
         "category": "Product",
         "locations": [
-            "Mohali"
+            "Pune"
         ],
-        "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-mohali-at-alphanumeric-ideas-private-limited1797855796",
+        "url": "https://internshala.com/internship/detail/flutter-internship-in-pune-at-assetcues-solutions-private-limited1798083945",
         "degrees": [
             "Bachelor's"
         ],
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 3,000 - 6,000 /month",
+        "date_posted": 1798573087,
+        "stipend": "₹ 10,000 - 20,000 /month",
         "duration": "6 Months",
         "skills": [
-            "MySQL",
+            "Git",
+            "Mobile Application Development",
+            "UI & UX Design",
+            "SQLite",
+            "GitHub",
+            "Flutter",
+            "REST API"
+        ]
+    },
+    {
+        "id": "3354045",
+        "company_name": "Jungleworks",
+        "title": "Software Testing",
+        "category": "Software",
+        "locations": [
+            "Chandigarh, Kharar, Mohali, Landran"
+        ],
+        "url": "https://internshala.com/internship/detail/software-testing-internship-in-multiple-locations-at-jungleworks1797325246",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 5,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "Software Testing",
+            "Manual Testing",
+            "Database Testing",
+            "Usability Testing"
+        ]
+    },
+    {
+        "id": "3357872",
+        "company_name": "Assetcues Solutions Private Limited",
+        "title": "Angular Developer",
+        "category": "Software",
+        "locations": [
+            "Pune"
+        ],
+        "url": "https://internshala.com/internship/detail/angular-developer-internship-in-pune-at-assetcues-solutions-private-limited1797930419",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 10,000 - 20,000 /month",
+        "duration": "6 Months",
+        "skills": [
             "JavaScript",
             "HTML 5",
-            "Python",
-            "Node.js",
-            "UI & UX Design",
-            "GitHub"
+            "CSS3",
+            "Bootstrap",
+            "REST API",
+            "Sass",
+            "TypeScript"
         ]
     },
     {
@@ -467,7 +520,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 15,000 - 20,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -475,29 +528,86 @@
         ]
     },
     {
-        "id": "3359105",
-        "company_name": "SAHOTA INFO PRIVATE LIMITED",
-        "title": "ASP.NET Core/C# Backend Development (Male Candidates)",
+        "id": "3361696",
+        "company_name": "Conscious Humanity Network Foundation",
+        "title": "Mobile App Development",
         "category": "Software",
         "locations": [
-            "Delhi"
+            "Work from home"
         ],
-        "url": "https://internshala.com/internship/detail/aspnet-core-c-backend-development-male-candidates-internship-in-delhi-at-sahota-info-private-limited1798447707",
+        "url": "https://internshala.com/internship/detail/work-from-home-mobile-app-development-internship-at-conscious-humanity-network-foundation1798571569",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 3,000 - 15,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "Java",
+            ".NET",
+            "Node.js",
+            "React",
+            "Flutter",
+            "REST API",
+            "React Native"
+        ]
+    },
+    {
+        "id": "3361633",
+        "company_name": "CodingZen",
+        "title": "Full Stack Coding Instructor (Ages 10-14)",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-full-stack-coding-instructor-ages-10-14-internship-at-codingzen1798558630",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 8,000 - 15,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python",
+            "Node.js",
+            "React"
+        ]
+    },
+    {
+        "id": "3361190",
+        "company_name": "Way2Society",
+        "title": "Flutter Development",
+        "category": "Software",
+        "locations": [
+            "Mumbai"
+        ],
+        "url": "https://internshala.com/internship/detail/flutter-development-internship-in-mumbai-at-way2society1798514844",
         "degrees": [
             "Bachelor's"
         ],
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 5,000 /month",
+        "date_posted": 1798573087,
+        "stipend": "₹ 7,000 - 7,001 /month",
         "duration": "6 Months",
         "skills": [
-            "C#",
-            ".NET",
-            "ASP.NET",
-            "C#.NET",
-            "Model View Controller(MVC)"
+            "Git",
+            "Mobile Application Development",
+            "Problem Solving",
+            "Coordination",
+            "Flutter",
+            "REST API",
+            "Dart"
         ]
     },
     {
@@ -515,7 +625,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 4,000 - 8,000 /month",
         "duration": "4 Months",
         "skills": [
@@ -543,7 +653,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 2,000 - 7,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -568,7 +678,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "Unpaid",
         "duration": "6 Months",
         "skills": [
@@ -595,7 +705,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 5,000 - 15,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -623,7 +733,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 10,000 - 12,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -646,7 +756,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 5,000 - 8,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -668,7 +778,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 5,000 /month",
         "duration": "2 Months",
         "skills": [
@@ -692,7 +802,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 3,000 - 15,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -720,12 +830,532 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 5,000 - 10,500 /month",
         "duration": "3 Months",
         "skills": [
             "HTML",
             "CSS"
+        ]
+    },
+    {
+        "id": "3361695",
+        "company_name": "Conscious Humanity Network Foundation",
+        "title": "Web Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-conscious-humanity-network-foundation1798571501",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 3,000 - 13,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "Java",
+            "PHP",
+            "MySQL",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "jQuery"
+        ]
+    },
+    {
+        "id": "3361488",
+        "company_name": "OpalCode",
+        "title": "Front End Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-opalcode1798540888",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 10,000 - 30,000 /month",
+        "duration": "2 Months",
+        "skills": [
+            "HTML",
+            "jQuery",
+            "Node.js",
+            "React",
+            "REST API"
+        ]
+    },
+    {
+        "id": "3361326",
+        "company_name": "OpalCode",
+        "title": "Full Stack Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-opalcode1798540484",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 15,000 - 23,000 /month",
+        "duration": "2 Months",
+        "skills": [
+            "JavaScript",
+            "AngularJS",
+            "Node.js",
+            "React",
+            "Bubble.io"
+        ]
+    },
+    {
+        "id": "3361461",
+        "company_name": "OpalCode",
+        "title": "Backend Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-backend-development-internship-at-opalcode1798538690",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 18,000 - 25,000 /month",
+        "duration": "2 Months",
+        "skills": [
+            "MongoDB",
+            "Django",
+            "Node.js",
+            "Express.js",
+            "REST API"
+        ]
+    },
+    {
+        "id": "3361391",
+        "company_name": "RSK Travel Consultants Private Limited",
+        "title": "QA Testing",
+        "category": "Software",
+        "locations": [
+            "Gurgaon"
+        ],
+        "url": "https://internshala.com/internship/detail/qa-testing-internship-in-gurgaon-at-rsk-travel-consultants-private-limited1798530383",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 6,000 - 10,000 /month",
+        "duration": "3 Months",
+        "skills": [
+            "Software Testing"
+        ]
+    },
+    {
+        "id": "3361382",
+        "company_name": "Pledge India Foundation",
+        "title": "Software Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-part-time-software-development-internship-at-pledge-india-foundation1798532154",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "Unpaid",
+        "duration": "1 Month",
+        "skills": [
+            "Java",
+            "MySQL",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python",
+            ".NET"
+        ]
+    },
+    {
+        "id": "3361381",
+        "company_name": "Pledge India Foundation",
+        "title": "Web Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-pledge-india-foundation1798529831",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "Unpaid",
+        "duration": "2 Weeks",
+        "skills": [
+            "HTML"
+        ]
+    },
+    {
+        "id": "3361378",
+        "company_name": "Hope Behind Tails Foundation",
+        "title": "Python Development",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-python-development-internship-at-hope-behind-tails-foundation1798529774",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "Unpaid",
+        "duration": "1 Month",
+        "skills": [
+            "HTML",
+            "CSS",
+            "Python",
+            "Django",
+            "Machine Learning",
+            "REST API",
+            "Flask"
+        ]
+    },
+    {
+        "id": "3361373",
+        "company_name": "Hope Behind Tails Foundation",
+        "title": "Front End Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-hope-behind-tails-foundation1798529749",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "Unpaid",
+        "duration": "1 Month",
+        "skills": [
+            "HTML"
+        ]
+    },
+    {
+        "id": "3361371",
+        "company_name": "Women First India Foundation",
+        "title": "Front End Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-women-first-india-foundation1798529677",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "Unpaid",
+        "duration": "1 Month",
+        "skills": [
+            "HTML",
+            "Frontend development"
+        ]
+    },
+    {
+        "id": "3361369",
+        "company_name": "Women First India Foundation",
+        "title": "Full Stack Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-women-first-india-foundation1798529640",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "Unpaid",
+        "duration": "1 Month",
+        "skills": [
+            "HTML",
+            "English Proficiency (Spoken)"
+        ]
+    },
+    {
+        "id": "3360209",
+        "company_name": "Bizlem Private Limited",
+        "title": "AI/ML & Python",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Navi Mumbai"
+        ],
+        "url": "https://internshala.com/internship/detail/ai-ml-python-internship-in-navi-mumbai-at-bizlem-private-limited1798529376",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 7,000 - 7,500 /month",
+        "duration": "6 Months",
+        "skills": [
+            "Python",
+            "Git",
+            "GitHub",
+            "REST API",
+            "NumPy",
+            "Pandas",
+            "Artificial Intelligence Markup Language (AIML)"
+        ]
+    },
+    {
+        "id": "3361339",
+        "company_name": "Alphanumeric Ideas Private Limited",
+        "title": "Full Stack Development",
+        "category": "Product",
+        "locations": [
+            "Mohali"
+        ],
+        "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-mohali-at-alphanumeric-ideas-private-limited1798527838",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 3,000 - 6,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "MySQL",
+            "JavaScript",
+            "HTML 5",
+            "Python",
+            "Node.js",
+            "UI & UX Design",
+            "GitHub"
+        ]
+    },
+    {
+        "id": "3361320",
+        "company_name": "OpalCode",
+        "title": "Web Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-part-time-web-development-internship-at-opalcode1798527748",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 18,000 - 25,000 /month",
+        "duration": "2 Months",
+        "skills": [
+            "CSS",
+            "JavaScript",
+            "jQuery",
+            "Node.js",
+            "React"
+        ]
+    },
+    {
+        "id": "3361258",
+        "company_name": "EvoNexis",
+        "title": "Python Development",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-python-development-internship-at-evonexis1798525118",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 12,000 - 24,000 /month",
+        "duration": "3 Months",
+        "skills": [
+            "HTML",
+            "CSS",
+            "Python",
+            "Django",
+            "Machine Learning",
+            "REST API",
+            "Flask"
+        ]
+    },
+    {
+        "id": "3361257",
+        "company_name": "EvoNexis",
+        "title": "Cyber Security",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-cyber-security-internship-at-evonexis1798525078",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 10,000 - 20,000 /month",
+        "duration": "3 Months",
+        "skills": [
+            "Python",
+            "Computer Networking",
+            "Linux",
+            "Ethical Hacking",
+            "VAPT",
+            "Web Application Security"
+        ]
+    },
+    {
+        "id": "3361239",
+        "company_name": "GreyLearn",
+        "title": "AI & Software Development",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-part-time-ai-software-development-internship-at-greylearn1798524582",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 6,000 - 10,000 /month",
+        "duration": "3 Months",
+        "skills": [
+            "Java",
+            "Python",
+            "Node.js",
+            "MS-Excel",
+            "React",
+            "Flutter"
+        ]
+    },
+    {
+        "id": "3361265",
+        "company_name": "EvoNexis",
+        "title": "Web Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-evonexis1798523339",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 17,000 - 30,000 /month",
+        "duration": "3 Months",
+        "skills": [
+            "PHP",
+            "MySQL",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "jQuery",
+            "WordPress"
+        ]
+    },
+    {
+        "id": "3361261",
+        "company_name": "EvoNexis",
+        "title": "Java Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-java-development-internship-at-evonexis1798523265",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 12,000 - 24,000 /month",
+        "duration": "3 Months",
+        "skills": [
+            "Java",
+            "MySQL",
+            "JSP",
+            "J2EE",
+            "Hibernate ORM(Java)",
+            "Spring MVC"
+        ]
+    },
+    {
+        "id": "3361089",
+        "company_name": "UGX Systems Private Limited",
+        "title": "Computer Vision",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Gurgaon"
+        ],
+        "url": "https://internshala.com/internship/detail/computer-vision-internship-in-gurgaon-at-ugx-systems-private-limited1798517949",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573087,
+        "stipend": "₹ 20,000 - 25,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "OpenCV",
+            "Python",
+            "Linux",
+            "Machine Learning",
+            "Computer Vision",
+            "Yolo"
         ]
     },
     {
@@ -743,7 +1373,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "₹ 5,000 - 12,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -769,7 +1399,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573087,
         "stipend": "Unpaid",
         "duration": "1 Month",
         "skills": [
@@ -779,31 +1409,187 @@
         ]
     },
     {
-        "id": "3361060",
-        "company_name": "Nish E-Service OPC Private Limited",
-        "title": "Mobile App Development",
+        "id": "3350156",
+        "company_name": "Dekhega India",
+        "title": "Web Development",
+        "category": "Software",
+        "locations": [
+            "Bhopal"
+        ],
+        "url": "https://internshala.com/internship/detail/web-development-internship-in-bhopal-at-dekhega-india1796816714",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573089,
+        "stipend": "₹ 5,000 - 10,000 /month",
+        "duration": "2 Months",
+        "skills": [
+            "MySQL",
+            "HTML",
+            "WordPress"
+        ]
+    },
+    {
+        "id": "3346357",
+        "company_name": "Credex",
+        "title": "Web Development",
         "category": "Software",
         "locations": [
             "Work from home"
         ],
-        "url": "https://internshala.com/internship/detail/work-from-home-mobile-app-development-internship-at-nish-e-service-opc-private-limited1798464199",
+        "url": "https://internshala.com/internship/detail/work-from-home-part-time-web-development-internship-at-credex1796297093",
         "degrees": [
             "Bachelor's"
         ],
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 1,000 - 1,001 /month",
+        "date_posted": 1798573089,
+        "stipend": "₹ 15,000 - 25,000 /month",
         "duration": "6 Months",
         "skills": [
+            "HTML",
+            "CSS",
+            "Git",
             "Node.js",
-            "Mobile Application Development",
-            "Swift",
-            "React Native",
-            "iOS",
-            "Android",
-            "Kotlin"
+            "React",
+            "REST API",
+            "Next.js"
+        ]
+    },
+    {
+        "id": "3360671",
+        "company_name": "Queens Of Change Foundation",
+        "title": "Web Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-queens-of-change-foundation1798439274",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573089,
+        "stipend": "Unpaid",
+        "duration": "2 Weeks",
+        "skills": [
+            "HTML"
+        ]
+    },
+    {
+        "id": "3347694",
+        "company_name": "Dekhega India",
+        "title": "Web Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-dekhega-india1796478957",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573089,
+        "stipend": "₹ 5,000 - 10,000 /month",
+        "duration": "1 Month",
+        "skills": [
+            "MS-Office",
+            "WordPress",
+            "Bootstrap",
+            "Search Engine Optimization (SEO)",
+            "Node.js",
+            "Analytical Thinking",
+            "MS-Excel"
+        ]
+    },
+    {
+        "id": "3357939",
+        "company_name": "Women First India Foundation",
+        "title": "Web Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-women-first-india-foundation1797922120",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573089,
+        "stipend": "Unpaid",
+        "duration": "1 Month",
+        "skills": [
+            "PHP",
+            "MySQL",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "jQuery",
+            "WordPress"
+        ]
+    },
+    {
+        "id": "3360544",
+        "company_name": "INFINEXA LEARNING SOLUTIONS PRIVATE LIMITED",
+        "title": "Web Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-infinexa-learning-solutions-private-limited1798400883",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573089,
+        "stipend": "₹ 15,000 - 20,000 /month",
+        "duration": "3 Months",
+        "skills": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Node.js",
+            "React"
+        ]
+    },
+    {
+        "id": "3356043",
+        "company_name": "AKS Tech",
+        "title": "Web Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-aks-tech1797580158",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573089,
+        "stipend": "₹ 25,000 - 30,000 /month",
+        "duration": "3 Months",
+        "skills": [
+            "PHP",
+            "MySQL",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "jQuery",
+            "WordPress"
         ]
     },
     {
@@ -821,7 +1607,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573089,
         "stipend": "₹ 1,000 - 2,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -835,78 +1621,26 @@
         ]
     },
     {
-        "id": "3360996",
-        "company_name": "NewZenAlpha Tech",
-        "title": "Embedded Systems",
-        "category": "Hardware",
+        "id": "3360938",
+        "company_name": "Zuget LLP",
+        "title": "Python Development",
+        "category": "AI/ML/Data",
         "locations": [
-            "Bangalore"
+            "Hyderabad"
         ],
-        "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-bangalore-at-newzenalpha-tech1798461522",
+        "url": "https://internshala.com/internship/detail/python-development-internship-in-hyderabad-at-zuget-llp1798459588",
         "degrees": [
             "Bachelor's"
         ],
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 10,000 - 25,000 /month",
+        "date_posted": 1798573089,
+        "stipend": "₹ 18,000 - 20,000 /month",
         "duration": "6 Months",
         "skills": [
-            "Python",
-            "Linux",
-            "C++ Programming",
-            "APIs"
-        ]
-    },
-    {
-        "id": "3359495",
-        "company_name": "Wissenhive",
-        "title": "Cloud Engineer",
-        "category": "Software",
-        "locations": [
-            "Noida"
-        ],
-        "url": "https://internshala.com/internship/detail/cloud-engineer-internship-in-noida-at-wissenhive1798460928",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 15,000 - 25,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "DNS",
-            "HTTP",
-            "Linux Administration",
-            "Firewall Configuration"
-        ]
-    },
-    {
-        "id": "3360852",
-        "company_name": "QNTFY",
-        "title": "Manual Testing",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-manual-testing-internship-at-qntfy1798453182",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 1,000 - 50,000 /month",
-        "duration": "3 Months",
-        "skills": [
-            "Software Testing",
-            "Automation",
-            "Test Automation",
-            "Python Libraries"
+            "MySQL",
+            "Python"
         ]
     },
     {
@@ -924,86 +1658,13 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573089,
         "stipend": "₹ 25,000 - 30,000 /month",
         "duration": "6 Months",
         "skills": [
             "Machine Learning",
             "Mobile Application Development",
             "Web development"
-        ]
-    },
-    {
-        "id": "3360689",
-        "company_name": "Freestone Infotech Private Limited",
-        "title": "Python Development",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Mumbai, Goregaon Kh"
-        ],
-        "url": "https://internshala.com/internship/detail/python-development-internship-in-multiple-locations-at-freestone-infotech-private-limited1798448956",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 10,000 - 15,000 /month",
-        "duration": "3 Months",
-        "skills": [
-            "Python",
-            "SQL",
-            "Artificial intelligence"
-        ]
-    },
-    {
-        "id": "3360442",
-        "company_name": "Learn Hill",
-        "title": "Mobile App Testing",
-        "category": "Product",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-part-time-mobile-app-testing-internship-at-learn-hill1798363741",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 1,000 - 1,001 /month",
-        "duration": "1 Month",
-        "skills": [
-            "Software Testing",
-            "UI & UX Design",
-            "Android"
-        ]
-    },
-    {
-        "id": "3360027",
-        "company_name": "NATIVE TECH HUB SOFTWARE SOLUTIONS",
-        "title": "Internet Of Things (IoT)",
-        "category": "Hardware",
-        "locations": [
-            "Hyderabad"
-        ],
-        "url": "https://internshala.com/internship/detail/internet-of-things-iot-internship-in-hyderabad-at-native-tech-hub-software-solutions1798454210",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 5,000 - 40,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "Python",
-            "Raspberry Pi",
-            "C Programming",
-            "Internet of Things (IoT)"
         ]
     },
     {
@@ -1021,7 +1682,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573089,
         "stipend": "₹ 2,000 - 5,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -1033,79 +1694,29 @@
         ]
     },
     {
-        "id": "3359972",
-        "company_name": "TechAnk",
-        "title": "Software Testing",
+        "id": "3359105",
+        "company_name": "SAHOTA INFO PRIVATE LIMITED",
+        "title": "ASP.NET Core/C# Backend Development (Male Candidates)",
         "category": "Software",
-        "locations": [
-            "Chandigarh, Panchkula"
-        ],
-        "url": "https://internshala.com/internship/detail/software-testing-internship-in-multiple-locations-at-techank1798447000",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 10,000 - 12,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "Software Testing",
-            "Manual Testing",
-            "Usability Testing"
-        ]
-    },
-    {
-        "id": "3359077",
-        "company_name": "SWETHAREDDY INNOVATIONS PRIVATE LIMITED",
-        "title": "Game Development",
-        "category": "Product",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-game-development-internship-at-swethareddy-innovations-private-limited1798445929",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 2,100 - 5,300 /month",
-        "duration": "4 Months",
-        "skills": [
-            "C#",
-            "Git",
-            "UI & UX Design",
-            "Animation",
-            "SQLite",
-            "Game development",
-            "Blender 3D"
-        ]
-    },
-    {
-        "id": "3359773",
-        "company_name": "Futkar Express Private Limited",
-        "title": "AI Agent Development",
-        "category": "AI/ML/Data",
         "locations": [
             "Delhi"
         ],
-        "url": "https://internshala.com/internship/detail/part-time-ai-agent-development-internship-in-delhi-at-futkar-express-private-limited1798441646",
+        "url": "https://internshala.com/internship/detail/aspnet-core-c-backend-development-male-candidates-internship-in-delhi-at-sahota-info-private-limited1798447707",
         "degrees": [
             "Bachelor's"
         ],
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 8,000 - 12,000 /month",
-        "duration": "2 Months",
+        "date_posted": 1798573089,
+        "stipend": "₹ 5,000 /month",
+        "duration": "6 Months",
         "skills": [
-            "SQL",
-            "JavaFX",
-            "Design System"
+            "C#",
+            ".NET",
+            "ASP.NET",
+            "C#.NET",
+            "Model View Controller(MVC)"
         ]
     },
     {
@@ -1123,7 +1734,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573089,
         "stipend": "Unpaid",
         "duration": "1 Month",
         "skills": [
@@ -1137,31 +1748,25 @@
         ]
     },
     {
-        "id": "3359634",
-        "company_name": "Minarsoft Technologies Private Limited",
-        "title": "ReactJS Development",
+        "id": "3360694",
+        "company_name": "She Can Foundation",
+        "title": "Full Stack Development",
         "category": "Software",
         "locations": [
-            "Chennai"
+            "Work from home"
         ],
-        "url": "https://internshala.com/internship/detail/reactjs-development-internship-in-chennai-at-minarsoft-technologies-private-limited1798440212",
+        "url": "https://internshala.com/internship/detail/work-from-home-part-time-full-stack-development-internship-at-she-can-foundation1798440152",
         "degrees": [
             "Bachelor's"
         ],
         "terms": [
-            "Co-Op"
+            "Summer 2026"
         ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 5,000 - 7,500 /month",
-        "duration": "3 Months",
+        "date_posted": 1798573089,
+        "stipend": "Unpaid",
+        "duration": "1 Month",
         "skills": [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "Git",
-            "GitHub",
-            "React",
-            "REST API"
+            "HTML"
         ]
     },
     {
@@ -1179,7 +1784,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573089,
         "stipend": "Unpaid",
         "duration": "1 Month",
         "skills": [
@@ -1202,7 +1807,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573089,
         "stipend": "Unpaid",
         "duration": "2 Weeks",
         "skills": [
@@ -1224,7 +1829,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573089,
         "stipend": "Unpaid",
         "duration": "1 Month",
         "skills": [
@@ -1246,7 +1851,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573089,
         "stipend": "Unpaid",
         "duration": "2 Weeks",
         "skills": [
@@ -1269,7 +1874,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573089,
         "stipend": "Unpaid",
         "duration": "1 Month",
         "skills": [
@@ -1280,55 +1885,6 @@
             "JavaScript",
             "Python",
             ".NET"
-        ]
-    },
-    {
-        "id": "3360678",
-        "company_name": "Women First India Foundation",
-        "title": "SQL Developer",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-sql-developer-internship-at-women-first-india-foundation1798439422",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "Unpaid",
-        "duration": "1 Month",
-        "skills": [
-            "HTML",
-            "SQL",
-            "MS SQL Server",
-            "SQLite",
-            "SSIS",
-            "SSMS"
-        ]
-    },
-    {
-        "id": "3360671",
-        "company_name": "Queens Of Change Foundation",
-        "title": "Web Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-queens-of-change-foundation1798439274",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "Unpaid",
-        "duration": "2 Weeks",
-        "skills": [
-            "HTML"
         ]
     },
     {
@@ -1346,7 +1902,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573089,
         "stipend": "₹ 12,000 - 25,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -1356,33 +1912,6 @@
             "J2EE",
             "Hibernate ORM(Java)",
             "Spring MVC"
-        ]
-    },
-    {
-        "id": "3360622",
-        "company_name": "Diffzene",
-        "title": "Cyber Security",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-cyber-security-internship-at-diffzene1798436754",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495167,
-        "stipend": "₹ 10,000 - 20,000 /month",
-        "duration": "3 Months",
-        "skills": [
-            "Python",
-            "Computer Networking",
-            "Linux",
-            "Ethical Hacking",
-            "VAPT",
-            "Web Application Security"
         ]
     },
     {
@@ -1400,740 +1929,9 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495167,
+        "date_posted": 1798573089,
         "stipend": "₹ 9,000 - 19,000 /month",
         "duration": "3 Months",
-        "skills": [
-            "HTML",
-            "CSS",
-            "Python",
-            "Django",
-            "Machine Learning",
-            "REST API",
-            "Flask"
-        ]
-    },
-    {
-        "id": "3350156",
-        "company_name": "Dekhega India",
-        "title": "Web Development",
-        "category": "Software",
-        "locations": [
-            "Bhopal"
-        ],
-        "url": "https://internshala.com/internship/detail/web-development-internship-in-bhopal-at-dekhega-india1796816714",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 5,000 - 10,000 /month",
-        "duration": "2 Months",
-        "skills": [
-            "MySQL",
-            "HTML",
-            "WordPress"
-        ]
-    },
-    {
-        "id": "3356043",
-        "company_name": "AKS Tech",
-        "title": "Web Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-aks-tech1797580158",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 25,000 - 30,000 /month",
-        "duration": "3 Months",
-        "skills": [
-            "PHP",
-            "MySQL",
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "jQuery",
-            "WordPress"
-        ]
-    },
-    {
-        "id": "3347694",
-        "company_name": "Dekhega India",
-        "title": "Web Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-dekhega-india1796478957",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 5,000 - 10,000 /month",
-        "duration": "1 Month",
-        "skills": [
-            "MS-Office",
-            "WordPress",
-            "Bootstrap",
-            "Search Engine Optimization (SEO)",
-            "Node.js",
-            "Analytical Thinking",
-            "MS-Excel"
-        ]
-    },
-    {
-        "id": "3360544",
-        "company_name": "INFINEXA LEARNING SOLUTIONS PRIVATE LIMITED",
-        "title": "Web Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-infinexa-learning-solutions-private-limited1798400883",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 15,000 - 20,000 /month",
-        "duration": "3 Months",
-        "skills": [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "Node.js",
-            "React"
-        ]
-    },
-    {
-        "id": "3357939",
-        "company_name": "Women First India Foundation",
-        "title": "Web Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-women-first-india-foundation1797922120",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "Unpaid",
-        "duration": "1 Month",
-        "skills": [
-            "PHP",
-            "MySQL",
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "jQuery",
-            "WordPress"
-        ]
-    },
-    {
-        "id": "3356027",
-        "company_name": "Pledge India Foundation",
-        "title": "Web Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-pledge-india-foundation1797579766",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "Unpaid",
-        "duration": "2 Weeks",
-        "skills": [
-            "HTML"
-        ]
-    },
-    {
-        "id": "3346357",
-        "company_name": "Credex",
-        "title": "Web Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-part-time-web-development-internship-at-credex1796297093",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 15,000 - 25,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "HTML",
-            "CSS",
-            "Git",
-            "Node.js",
-            "React",
-            "REST API",
-            "Next.js"
-        ]
-    },
-    {
-        "id": "3360609",
-        "company_name": "Diffzene",
-        "title": "Web Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-diffzene1798435811",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 12,000 - 25,000 /month",
-        "duration": "3 Months",
-        "skills": [
-            "PHP",
-            "MySQL",
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "jQuery",
-            "WordPress"
-        ]
-    },
-    {
-        "id": "3360552",
-        "company_name": "INFINEXA LEARNING SOLUTIONS PRIVATE LIMITED",
-        "title": "Python Development",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-part-time-python-development-internship-at-infinexa-learning-solutions-private-limited1798432425",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 10,000 - 20,000 /month",
-        "duration": "4 Months",
-        "skills": [
-            "HTML",
-            "CSS",
-            "Python",
-            "REST API",
-            "Flask"
-        ]
-    },
-    {
-        "id": "3360554",
-        "company_name": "INFINEXA LEARNING SOLUTIONS PRIVATE LIMITED",
-        "title": "Front End Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-infinexa-learning-solutions-private-limited1798401508",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 10,000 - 15,000 /month",
-        "duration": "5 Months",
-        "skills": [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "jQuery",
-            "Bootstrap",
-            "React"
-        ]
-    },
-    {
-        "id": "3360550",
-        "company_name": "INFINEXA LEARNING SOLUTIONS PRIVATE LIMITED",
-        "title": "Backend Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-backend-development-internship-at-infinexa-learning-solutions-private-limited1798401163",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 10,000 - 15,000 /month",
-        "duration": "4 Months",
-        "skills": [
-            "MySQL",
-            "MongoDB",
-            "Node.js",
-            "Express.js",
-            "REST API"
-        ]
-    },
-    {
-        "id": "3360527",
-        "company_name": "Maxgen Technologies Private Limited",
-        "title": "MERN Stack",
-        "category": "Software",
-        "locations": [
-            "Ahmedabad, Mehsana, Rajkot"
-        ],
-        "url": "https://internshala.com/internship/detail/mern-stack-internship-in-multiple-locations-at-maxgen-technologies-private-limited1798394523",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 5,000 - 12,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "Node.js",
-            "Web development",
-            "React",
-            "MERN"
-        ]
-    },
-    {
-        "id": "3360525",
-        "company_name": "Maxgen Technologies Private Limited",
-        "title": "Python Developer",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Ahmedabad, Rajkot, Anand"
-        ],
-        "url": "https://internshala.com/internship/detail/python-developer-internship-in-multiple-locations-at-maxgen-technologies-private-limited1798394458",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 5,000 - 12,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "Python",
-            "Django",
-            "Web development"
-        ]
-    },
-    {
-        "id": "3360416",
-        "company_name": "Aviate Manpower",
-        "title": "Quantum Computing",
-        "category": "Software",
-        "locations": [
-            "Mumbai"
-        ],
-        "url": "https://internshala.com/internship/detail/quantum-computing-internship-in-mumbai-at-aviate-manpower1798354132",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 5,500 - 6,500 /month",
-        "duration": "6 Months",
-        "skills": [
-            "Python",
-            "Physics",
-            "Mathematics",
-            "Research and Analytics"
-        ]
-    },
-    {
-        "id": "3360405",
-        "company_name": "EvoNexis",
-        "title": "Python Development",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-python-development-internship-at-evonexis1798350542",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 12,000 - 24,000 /month",
-        "duration": "3 Months",
-        "skills": [
-            "HTML",
-            "CSS",
-            "Python",
-            "Django",
-            "Machine Learning",
-            "REST API",
-            "Flask"
-        ]
-    },
-    {
-        "id": "3360399",
-        "company_name": "EvoNexis",
-        "title": "Java Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-java-development-internship-at-evonexis1798349693",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 12,000 - 24,000 /month",
-        "duration": "3 Months",
-        "skills": [
-            "Java",
-            "MySQL",
-            "JSP",
-            "J2EE",
-            "Hibernate ORM(Java)",
-            "Spring MVC"
-        ]
-    },
-    {
-        "id": "3360398",
-        "company_name": "EvoNexis",
-        "title": "Web Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-evonexis1798349658",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 17,000 - 30,000 /month",
-        "duration": "3 Months",
-        "skills": [
-            "PHP",
-            "MySQL",
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "jQuery",
-            "WordPress"
-        ]
-    },
-    {
-        "id": "3360330",
-        "company_name": "Codeatrix",
-        "title": "Web Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-part-time-web-development-internship-at-codeatrix1798347027",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 15,000 - 22,000 /month",
-        "duration": "2 Months",
-        "skills": [
-            "PHP",
-            "HTML",
-            "CSS",
-            "Node.js",
-            "React"
-        ]
-    },
-    {
-        "id": "3360313",
-        "company_name": "Codeatrix",
-        "title": "Backend Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-backend-development-internship-at-codeatrix1798346948",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 20,000 - 27,000 /month",
-        "duration": "2 Months",
-        "skills": [
-            "PHP",
-            "MySQL",
-            "HTML",
-            "Python",
-            "MongoDB"
-        ]
-    },
-    {
-        "id": "3360351",
-        "company_name": "Maxgen Technologies Private Limited",
-        "title": "Python Developer",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Aurangabad, Pune, Shil"
-        ],
-        "url": "https://internshala.com/internship/detail/python-developer-internship-in-multiple-locations-at-maxgen-technologies-private-limited1798305886",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 5,000 - 12,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "Python",
-            "Django",
-            "Web development"
-        ]
-    },
-    {
-        "id": "3360349",
-        "company_name": "Maxgen Technologies Private Limited",
-        "title": "Data Analyst",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Ahmedabad, Rajkot, Anand"
-        ],
-        "url": "https://internshala.com/internship/detail/data-analyst-internship-in-multiple-locations-at-maxgen-technologies-private-limited1798305197",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 5,000 - 12,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "Data Analytics",
-            "Advanced Excel",
-            "Tableau",
-            "Data Analysis"
-        ]
-    },
-    {
-        "id": "3360347",
-        "company_name": "Maxgen Technologies Private Limited",
-        "title": "Python Development",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Ahmedabad, Mehsana, Rajkot"
-        ],
-        "url": "https://internshala.com/internship/detail/python-development-internship-in-multiple-locations-at-maxgen-technologies-private-limited1798305065",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 5,000 - 12,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "Python",
-            "Django",
-            "REST API",
-            "Flask"
-        ]
-    },
-    {
-        "id": "3360334",
-        "company_name": "Codeatrix",
-        "title": "Full Stack Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-full-stack-development-internship-at-codeatrix1798297688",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 20,000 - 27,000 /month",
-        "duration": "2 Months",
-        "skills": [
-            "PHP",
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "Python",
-            "Node.js",
-            "React"
-        ]
-    },
-    {
-        "id": "3360304",
-        "company_name": "Codeatrix",
-        "title": "Front End Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-codeatrix1798291040",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 20,000 - 27,000 /month",
-        "duration": "2 Months",
-        "skills": [
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "Node.js",
-            "React"
-        ]
-    },
-    {
-        "id": "3358324",
-        "company_name": "Albanoir",
-        "title": "Full Stack Development",
-        "category": "Software",
-        "locations": [
-            "Ahmedabad"
-        ],
-        "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-ahmedabad-at-albanoir1798287709",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 5,000 - 8,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "MySQL",
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "MongoDB",
-            "Git",
-            "AngularJS"
-        ]
-    },
-    {
-        "id": "3360227",
-        "company_name": "Eduminatti",
-        "title": "Web Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-web-development-internship-at-eduminatti1798280986",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495169,
-        "stipend": "₹ 8,000 /month",
-        "duration": "2 Months",
-        "skills": [
-            "Blogging",
-            "Creative Writing",
-            "English Proficiency (Spoken)",
-            "English Proficiency (Written)"
-        ]
-    },
-    {
-        "id": "3358701",
-        "company_name": "Queens Of Change Foundation",
-        "title": "Python Development",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-python-development-internship-at-queens-of-change-foundation1798011212",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495171,
-        "stipend": "Unpaid",
-        "duration": "2 Weeks",
-        "skills": [
-            "Python"
-        ]
-    },
-    {
-        "id": "3357080",
-        "company_name": "Hope Behind Tails Foundation",
-        "title": "Python Development",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-part-time-python-development-internship-at-hope-behind-tails-foundation1797831069",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495171,
-        "stipend": "Unpaid",
-        "duration": "1 Month",
         "skills": [
             "HTML",
             "CSS",
@@ -2159,7 +1957,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "Unpaid",
         "duration": "1 Month",
         "skills": [
@@ -2170,87 +1968,6 @@
             "Machine Learning",
             "REST API",
             "Flask"
-        ]
-    },
-    {
-        "id": "3356028",
-        "company_name": "Pledge India Foundation",
-        "title": "Software Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-part-time-software-development-internship-at-pledge-india-foundation1797592691",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495171,
-        "stipend": "Unpaid",
-        "duration": "1 Month",
-        "skills": [
-            "Java",
-            "MySQL",
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "Python",
-            ".NET"
-        ]
-    },
-    {
-        "id": "3359412",
-        "company_name": "NayePankh Foundation",
-        "title": "Software Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-software-development-internship-at-nayepankh-foundation1798104282",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495171,
-        "stipend": "Unpaid",
-        "duration": "1 Month",
-        "skills": [
-            "Java",
-            "MySQL",
-            "HTML",
-            "CSS",
-            "JavaScript",
-            "Python",
-            ".NET"
-        ]
-    },
-    {
-        "id": "3357950",
-        "company_name": "Pledge India Foundation",
-        "title": "Python Development",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-python-development-internship-at-pledge-india-foundation1797922420",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495171,
-        "stipend": "Unpaid",
-        "duration": "1 Month",
-        "skills": [
-            "HTML",
-            "CSS",
-            "Python",
-            "REST API"
         ]
     },
     {
@@ -2268,7 +1985,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "Unpaid",
         "duration": "1 Month",
         "skills": [
@@ -2279,6 +1996,205 @@
             "Python",
             "MongoDB",
             "Django"
+        ]
+    },
+    {
+        "id": "3357950",
+        "company_name": "Pledge India Foundation",
+        "title": "Python Development",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-python-development-internship-at-pledge-india-foundation1797922420",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573091,
+        "stipend": "Unpaid",
+        "duration": "1 Month",
+        "skills": [
+            "HTML",
+            "CSS",
+            "Python",
+            "REST API"
+        ]
+    },
+    {
+        "id": "3359412",
+        "company_name": "NayePankh Foundation",
+        "title": "Software Development",
+        "category": "Software",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-software-development-internship-at-nayepankh-foundation1798104282",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573091,
+        "stipend": "Unpaid",
+        "duration": "1 Month",
+        "skills": [
+            "Java",
+            "MySQL",
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Python",
+            ".NET"
+        ]
+    },
+    {
+        "id": "3358701",
+        "company_name": "Queens Of Change Foundation",
+        "title": "Python Development",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-python-development-internship-at-queens-of-change-foundation1798011212",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573091,
+        "stipend": "Unpaid",
+        "duration": "2 Weeks",
+        "skills": [
+            "Python"
+        ]
+    },
+    {
+        "id": "3360552",
+        "company_name": "INFINEXA LEARNING SOLUTIONS PRIVATE LIMITED",
+        "title": "Python Development",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Work from home"
+        ],
+        "url": "https://internshala.com/internship/detail/work-from-home-part-time-python-development-internship-at-infinexa-learning-solutions-private-limited1798432425",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Summer 2026"
+        ],
+        "date_posted": 1798573091,
+        "stipend": "₹ 10,000 - 20,000 /month",
+        "duration": "4 Months",
+        "skills": [
+            "HTML",
+            "CSS",
+            "Python",
+            "REST API",
+            "Flask"
+        ]
+    },
+    {
+        "id": "3360525",
+        "company_name": "Maxgen Technologies Private Limited",
+        "title": "Python Developer",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Ahmedabad, Rajkot, Anand"
+        ],
+        "url": "https://internshala.com/internship/detail/python-developer-internship-in-multiple-locations-at-maxgen-technologies-private-limited1798394458",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573091,
+        "stipend": "₹ 5,000 - 12,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "Python",
+            "Django",
+            "Web development"
+        ]
+    },
+    {
+        "id": "3360351",
+        "company_name": "Maxgen Technologies Private Limited",
+        "title": "Python Developer",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Aurangabad, Pune, Shil"
+        ],
+        "url": "https://internshala.com/internship/detail/python-developer-internship-in-multiple-locations-at-maxgen-technologies-private-limited1798305886",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573091,
+        "stipend": "₹ 5,000 - 12,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "Python",
+            "Django",
+            "Web development"
+        ]
+    },
+    {
+        "id": "3360349",
+        "company_name": "Maxgen Technologies Private Limited",
+        "title": "Data Analyst",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Ahmedabad, Rajkot, Anand"
+        ],
+        "url": "https://internshala.com/internship/detail/data-analyst-internship-in-multiple-locations-at-maxgen-technologies-private-limited1798305197",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573091,
+        "stipend": "₹ 5,000 - 12,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "Data Analytics",
+            "Advanced Excel",
+            "Tableau",
+            "Data Analysis"
+        ]
+    },
+    {
+        "id": "3360347",
+        "company_name": "Maxgen Technologies Private Limited",
+        "title": "Python Development",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Ahmedabad, Mehsana, Rajkot"
+        ],
+        "url": "https://internshala.com/internship/detail/python-development-internship-in-multiple-locations-at-maxgen-technologies-private-limited1798305065",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573091,
+        "stipend": "₹ 5,000 - 12,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "Python",
+            "Django",
+            "REST API",
+            "Flask"
         ]
     },
     {
@@ -2296,7 +2212,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 20,000 - 27,000 /month",
         "duration": "2 Months",
         "skills": [
@@ -2322,7 +2238,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 10,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -2347,7 +2263,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 5,000 - 12,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -2371,7 +2287,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 5,000 - 12,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -2395,7 +2311,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 15,000 - 20,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -2423,7 +2339,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 5,000 - 6,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -2451,7 +2367,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 12,000 - 24,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -2479,7 +2395,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 10,000 - 10,001 /month",
         "duration": "3 Months",
         "skills": [
@@ -2504,7 +2420,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "Unpaid",
         "duration": "1 Month",
         "skills": [
@@ -2532,7 +2448,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "Unpaid",
         "duration": "1 Month",
         "skills": [
@@ -2560,7 +2476,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 5,000 - 6,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -2587,7 +2503,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "Unpaid",
         "duration": "1 Month",
         "skills": [
@@ -2615,7 +2531,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 10,000 - 20,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -2643,7 +2559,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 5,000 - 12,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -2668,7 +2584,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 3,000 - 5,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -2695,7 +2611,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 5,000 - 12,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -2719,7 +2635,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 30,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -2745,7 +2661,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 5,000 - 15,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -2773,7 +2689,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 12,000 - 25,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -2800,7 +2716,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 5,000 - 10,000 /month",
         "duration": "2 Months",
         "skills": [
@@ -2823,7 +2739,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 5,000 - 12,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -2847,7 +2763,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 5,000 - 12,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -2871,7 +2787,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 2,000 - 16,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -2898,7 +2814,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 19,000 - 20,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -2926,7 +2842,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 5,000 - 12,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -2950,7 +2866,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 5,000 - 8,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -2975,7 +2891,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 5,000 - 12,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -2999,7 +2915,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495171,
+        "date_posted": 1798573091,
         "stipend": "₹ 4,000 - 5,000 /month",
         "duration": "4 Weeks",
         "skills": [
@@ -3010,235 +2926,6 @@
             "Node.js",
             "Flask",
             "NumPy"
-        ]
-    },
-    {
-        "id": "3347946",
-        "company_name": "NDFM Business World Pvt. Ltd.",
-        "title": "Artificial Neural Networks",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-artificial-neural-networks-internship-at-ndfm-business-world-pvt-ltd1796618278",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495171,
-        "stipend": "₹ 7,000 - 8,000 /month",
-        "duration": "4 Weeks",
-        "skills": [
-            "Python",
-            "Neural Networks",
-            "Deep Learning",
-            "Artificial intelligence"
-        ]
-    },
-    {
-        "id": "3347957",
-        "company_name": "NDFM Business World Pvt. Ltd.",
-        "title": "Backend Development",
-        "category": "Software",
-        "locations": [
-            "Work from home"
-        ],
-        "url": "https://internshala.com/internship/detail/work-from-home-backend-development-internship-at-ndfm-business-world-pvt-ltd1796562881",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Summer 2026"
-        ],
-        "date_posted": 1798495171,
-        "stipend": "₹ 4,000 - 5,000 /month",
-        "duration": "4 Weeks",
-        "skills": [
-            "Java",
-            "PHP",
-            "MySQL",
-            "Python",
-            "MongoDB",
-            "Django",
-            "Node.js"
-        ]
-    },
-    {
-        "id": "3347877",
-        "company_name": "Maxgen Technologies Private Limited",
-        "title": "Data Analyst",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Pune"
-        ],
-        "url": "https://internshala.com/internship/detail/data-analyst-internship-in-pune-at-maxgen-technologies-private-limited1796544293",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495171,
-        "stipend": "₹ 5,000 - 12,000 /month",
-        "duration": "3 Months",
-        "skills": [
-            "Data Analytics",
-            "Advanced Excel",
-            "Tableau",
-            "Data Analysis"
-        ]
-    },
-    {
-        "id": "3347565",
-        "company_name": "Requin Solutions Private Limited",
-        "title": "Technical Analyst",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Jaipur"
-        ],
-        "url": "https://internshala.com/internship/detail/technical-analyst-internship-in-jaipur-at-requin-solutions-private-limited1796463717",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495171,
-        "stipend": "₹ 10,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "MySQL",
-            "Python",
-            "Data Analytics",
-            "Statistical Modeling",
-            "Machine Learning",
-            "Data Visualization",
-            "scikit-learn"
-        ]
-    },
-    {
-        "id": "3341933",
-        "company_name": "Piyush Khandelia",
-        "title": "Business Development (Sales)",
-        "category": "Software",
-        "locations": [
-            "Kolkata"
-        ],
-        "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-kolkata-at-piyush-khandelia1796031205",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495173,
-        "stipend": "₹ 12,000 - 12,001 /month",
-        "duration": "6 Months",
-        "skills": [
-            "Time Management",
-            "Client Relationship Management (CRM)",
-            "Business Development",
-            "Interpersonal skills",
-            "Market research"
-        ]
-    },
-    {
-        "id": "3359022",
-        "company_name": "Poshahaar",
-        "title": "Content and Social Media Marketing",
-        "category": "Software",
-        "locations": [
-            "Pune"
-        ],
-        "url": "https://internshala.com/internship/detail/part-time-content-and-social-media-marketing-internship-in-pune-at-poshahaar1798084282",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495173,
-        "stipend": "₹ 15,000 /month",
-        "duration": "3 Months",
-        "skills": [
-            "Social Media Marketing",
-            "Content Writing",
-            "Video Editing",
-            "Canva",
-            "Instagram Marketing"
-        ]
-    },
-    {
-        "id": "3358561",
-        "company_name": "Peers Global Business Media Private Limited",
-        "title": "Business Development (Sales)",
-        "category": "Software",
-        "locations": [
-            "Ahmedabad"
-        ],
-        "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-ahmedabad-at-peers-global-business-media-private-limited1798264825",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495173,
-        "stipend": "₹ 13,000 - 30,000 /month",
-        "duration": "3 Months",
-        "skills": [
-            "Leadership",
-            "MS-Excel",
-            "Effective Communication"
-        ]
-    },
-    {
-        "id": "3358894",
-        "company_name": "Poshahaar",
-        "title": "Sales",
-        "category": "Software",
-        "locations": [
-            "Pune"
-        ],
-        "url": "https://internshala.com/internship/detail/sales-internship-in-pune-at-poshahaar1798084549",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495173,
-        "stipend": "₹ 15,000 /month",
-        "duration": "3 Months",
-        "skills": [
-            "Sales Support",
-            "Sales"
-        ]
-    },
-    {
-        "id": "3360933",
-        "company_name": "Zuget LLP",
-        "title": "Artificial Intelligence (AI)",
-        "category": "AI/ML/Data",
-        "locations": [
-            "Hyderabad"
-        ],
-        "url": "https://internshala.com/internship/detail/artificial-intelligence-ai-internship-in-hyderabad-at-zuget-llp1798459519",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495173,
-        "stipend": "₹ 18,000 - 20,000 /month",
-        "duration": "6 Months",
-        "skills": [
-            "Python",
-            "Machine Learning",
-            "Natural Language Processing (NLP)"
         ]
     },
     {
@@ -3256,7 +2943,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 8,000 - 15,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -3266,6 +2953,79 @@
             "Professional Development",
             "Interpersonal skills",
             "Effective Communication"
+        ]
+    },
+    {
+        "id": "3359022",
+        "company_name": "Poshahaar",
+        "title": "Content and Social Media Marketing",
+        "category": "Software",
+        "locations": [
+            "Pune"
+        ],
+        "url": "https://internshala.com/internship/detail/part-time-content-and-social-media-marketing-internship-in-pune-at-poshahaar1798084282",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573093,
+        "stipend": "₹ 10,000 - 15,000 /month",
+        "duration": "3 Months",
+        "skills": [
+            "Social Media Marketing",
+            "Content Writing",
+            "Video Editing",
+            "Canva",
+            "Instagram Marketing"
+        ]
+    },
+    {
+        "id": "3358894",
+        "company_name": "Poshahaar",
+        "title": "Sales",
+        "category": "Software",
+        "locations": [
+            "Pune"
+        ],
+        "url": "https://internshala.com/internship/detail/sales-internship-in-pune-at-poshahaar1798084549",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573093,
+        "stipend": "₹ 15,000 /month",
+        "duration": "3 Months",
+        "skills": [
+            "Sales Support",
+            "Sales"
+        ]
+    },
+    {
+        "id": "3353814",
+        "company_name": "M R SINGHWI & CO",
+        "title": "Accounting & Taxation",
+        "category": "Software",
+        "locations": [
+            "Kolkata"
+        ],
+        "url": "https://internshala.com/internship/detail/chartered-accountancy-ca-internship-in-kolkata-at-m-r-singhwi-co1797316373",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573093,
+        "stipend": "₹ 6,000 - 10,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "MS-Office",
+            "Accounting",
+            "MS-Excel"
         ]
     },
     {
@@ -3283,7 +3043,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 15,000 - 20,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -3294,6 +3054,90 @@
             "Lead Generation",
             "MIS",
             "Sales Management"
+        ]
+    },
+    {
+        "id": "3360288",
+        "company_name": "Kitab India Private Limited",
+        "title": "Video Editing/Making",
+        "category": "Software",
+        "locations": [
+            "Hyderabad"
+        ],
+        "url": "https://internshala.com/internship/detail/video-editing-making-internship-in-hyderabad-at-kitab-india-private-limited1798518374",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573093,
+        "stipend": "₹ 15,000 - 30,000 /month",
+        "duration": "3 Months",
+        "skills": [
+            "Social Media Marketing",
+            "Adobe Photoshop",
+            "Video Editing",
+            "Adobe Premiere Pro",
+            "Final Cut Pro",
+            "Creative Writing",
+            "Video Making"
+        ]
+    },
+    {
+        "id": "3357772",
+        "company_name": "Mr n Mrs Pet",
+        "title": "Content Writing",
+        "category": "Software",
+        "locations": [
+            "Jaipur"
+        ],
+        "url": "https://internshala.com/internship/detail/content-writing-internship-in-jaipur-at-mr-n-mrs-pet1797910854",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573093,
+        "stipend": "₹ 10,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "Social Media Marketing",
+            "Blogging",
+            "Digital Marketing",
+            "Search Engine Optimization (SEO)",
+            "Creative Writing",
+            "English Proficiency (Spoken)",
+            "English Proficiency (Written)"
+        ]
+    },
+    {
+        "id": "3353240",
+        "company_name": "Quick Alert AI",
+        "title": "Video Editing/Making",
+        "category": "Software",
+        "locations": [
+            "Mumbai"
+        ],
+        "url": "https://internshala.com/internship/detail/video-editing-making-internship-in-mumbai-at-quick-alert-ai1797240690",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573093,
+        "stipend": "₹ 16,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "Adobe Photoshop",
+            "Video Editing",
+            "Adobe Premiere Pro",
+            "Adobe After Effects",
+            "Canva",
+            "Generative AI Tools",
+            "Content Editing"
         ]
     },
     {
@@ -3311,7 +3155,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 8,000 - 10,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -3324,28 +3168,30 @@
         ]
     },
     {
-        "id": "3359249",
-        "company_name": "Magic Bus India",
-        "title": "Supply Chain Management (SCM)",
-        "category": "AI/ML/Data",
+        "id": "3360206",
+        "company_name": "Brands2be",
+        "title": "Business Development (Sales)",
+        "category": "Software",
         "locations": [
-            "Navi Mumbai"
+            "Kolkata"
         ],
-        "url": "https://internshala.com/internship/detail/part-time-supply-chain-management-scm-internship-in-navi-mumbai-at-magic-bus-india1798456064",
+        "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-kolkata-at-brands2be1798278500",
         "degrees": [
             "Bachelor's"
         ],
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
-        "stipend": "₹ 2,000 - 10,000 /month",
+        "date_posted": 1798573093,
+        "stipend": "₹ 11,000 - 15,000 /month",
         "duration": "6 Months",
         "skills": [
-            "MS-PowerPoint",
-            "Vendor Management",
-            "MS-Excel",
-            "Procurement"
+            "B2B Sales",
+            "LinkedIn Marketing",
+            "English Proficiency (Spoken)",
+            "English Proficiency (Written)",
+            "Sales",
+            "Effective Communication"
         ]
     },
     {
@@ -3363,7 +3209,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 10,500 - 27,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -3390,7 +3236,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 8,000 - 10,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -3416,7 +3262,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 12,000 - 15,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -3439,7 +3285,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 9,000 - 10,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -3463,7 +3309,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 15,000 - 20,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -3487,7 +3333,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 24,000 - 28,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -3515,7 +3361,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 20,000 - 25,000 /month",
         "duration": "24 Months",
         "skills": [
@@ -3539,7 +3385,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 28,000 - 29,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -3567,7 +3413,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 18,000 - 20,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -3594,7 +3440,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 20,000 - 45,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -3616,7 +3462,7 @@
         "terms": [
             "Summer 2026"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "Performance Based",
         "duration": "3 Months",
         "skills": [
@@ -3638,7 +3484,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 10,000 - 15,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -3662,64 +3508,13 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 12,000 - 15,000 /month",
         "duration": "1 Month",
         "skills": [
             "Client Interaction",
             "Sales",
             "Effective Communication"
-        ]
-    },
-    {
-        "id": "3349885",
-        "company_name": "Bajaj Capital Limited",
-        "title": "Sales",
-        "category": "Software",
-        "locations": [
-            "Gurgaon"
-        ],
-        "url": "https://internshala.com/internship/detail/sales-internship-in-gurgaon-at-bajaj-capital-limited1797391020",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495173,
-        "stipend": "₹ 7,500 /month",
-        "duration": "3 Months",
-        "skills": [
-            "Sales",
-            "Financial Services"
-        ]
-    },
-    {
-        "id": "3352429",
-        "company_name": "D2 International",
-        "title": "Fashion Design And Merchandising",
-        "category": "Product",
-        "locations": [
-            "Kolkata"
-        ],
-        "url": "https://internshala.com/internship/detail/fashion-design-and-merchandising-internship-in-kolkata-at-d2-international1797313327",
-        "degrees": [
-            "Bachelor's"
-        ],
-        "terms": [
-            "Co-Op"
-        ],
-        "date_posted": 1798495173,
-        "stipend": "₹ 10,000 - 15,000 /month",
-        "duration": "4 Months",
-        "skills": [
-            "CorelDRAW",
-            "Adobe Illustrator",
-            "Creative Thinking",
-            "Problem Solving",
-            "Coordination",
-            "Product Development",
-            "Adaptability"
         ]
     },
     {
@@ -3737,7 +3532,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 10,000 - 15,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -3764,7 +3559,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 14,500 - 15,000 /month",
         "duration": "4 Months",
         "skills": [
@@ -3791,7 +3586,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 13,000 - 14,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -3814,7 +3609,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 17,000 - 25,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -3837,7 +3632,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 10,000 - 15,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -3862,7 +3657,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 15,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -3884,7 +3679,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 20,000 - 25,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -3910,7 +3705,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "AED 3,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -3938,7 +3733,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 5,000 - 6,000 /month",
         "duration": "4 Months",
         "skills": [
@@ -3962,7 +3757,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 12,000 - 14,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -3985,7 +3780,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 13,000 - 15,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -4010,7 +3805,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 5,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -4033,7 +3828,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 10,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -4058,7 +3853,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 10,000 - 12,500 /month",
         "duration": "3 Months",
         "skills": [
@@ -4082,7 +3877,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 10,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -4108,7 +3903,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 15,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -4136,7 +3931,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 10,000 - 12,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -4159,7 +3954,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 9,900 - 10,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -4185,7 +3980,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 15,000 - 15,001 /month",
         "duration": "6 Months",
         "skills": [
@@ -4209,7 +4004,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 11,500 - 14,500 /month",
         "duration": "4 Months",
         "skills": [
@@ -4232,7 +4027,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 11,000 - 25,000 /month",
         "duration": "3 Months",
         "skills": [
@@ -4256,7 +4051,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 29,000 - 33,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -4280,7 +4075,7 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 10,000 /month",
         "duration": "6 Months",
         "skills": [
@@ -4305,12 +4100,84 @@
         "terms": [
             "Co-Op"
         ],
-        "date_posted": 1798495173,
+        "date_posted": 1798573093,
         "stipend": "₹ 1,00,000 /month",
         "duration": "6 Months",
         "skills": [
             "Accounting",
             "Financial Analysis"
+        ]
+    },
+    {
+        "id": "3343844",
+        "company_name": "One Of The Big Four Professional Services Firms",
+        "title": "Trainee",
+        "category": "AI/ML/Data",
+        "locations": [
+            "Bangalore, Hyderabad"
+        ],
+        "url": "https://internshala.com/internship/detail/trainee-internship-in-multiple-locations-at-one-of-the-big-four-professional-services-firms1796040980",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573093,
+        "stipend": "₹ 25,000 /month",
+        "duration": "5 Months",
+        "skills": [
+            "Effective Communication",
+            "Written Communication",
+            "Spoken Communication"
+        ]
+    },
+    {
+        "id": "3343596",
+        "company_name": "The Belgian Waffle Co.",
+        "title": "Human Resources (HR)",
+        "category": "Software",
+        "locations": [
+            "Pune"
+        ],
+        "url": "https://internshala.com/internship/detail/human-resources-hr-internship-in-pune-at-the-belgian-waffle-co1796023654",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573093,
+        "stipend": "₹ 10,000 - 12,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "MS-Office",
+            "Recruitment",
+            "Onboarding"
+        ]
+    },
+    {
+        "id": "3340471",
+        "company_name": "Navi Technologies Private Limited",
+        "title": "Debt Management",
+        "category": "Software",
+        "locations": [
+            "Delhi, Kolkata, Pune, Hyderabad, Mumbai, Bangalore"
+        ],
+        "url": "https://internshala.com/internship/detail/debt-management-internship-in-multiple-locations-at-navi-technologies-private-limited1795660145",
+        "degrees": [
+            "Bachelor's"
+        ],
+        "terms": [
+            "Co-Op"
+        ],
+        "date_posted": 1798573093,
+        "stipend": "₹ 20,500 - 25,000 /month",
+        "duration": "6 Months",
+        "skills": [
+            "Field Work",
+            "Collections",
+            "Field Sales"
         ]
     }
 ]
